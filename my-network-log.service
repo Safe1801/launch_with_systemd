@@ -1,0 +1,14 @@
+[Unit]
+Description=Ping a server and log it
+Requires=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+StandardOutput=append:/var/log/network-log/ping.txt
+ExecStart=date '+%%T'
+ExecStart=ping -c 4 wutsdawrd.com
+
+
+[Install]
+WantedBy=multi-user.target
