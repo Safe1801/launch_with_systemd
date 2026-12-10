@@ -1,0 +1,44 @@
+22:21:20
+PING wutsdawrd.com (185.158.133.1) 56(84) bytes of data.
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=1 ttl=57 time=20.5 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=2 ttl=57 time=21.4 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=3 ttl=57 time=18.4 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=4 ttl=57 time=20.8 ms
+
+--- wutsdawrd.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3013ms
+rtt min/avg/max/mdev = 18.426/20.259/21.385/1.109 ms
+22:27:27
+ping: wutsdawrd.com: Name or service not known
+22:33:45
+ping: wutsdawrd.com: Name or service not known
+22:38:49
+PING wutsdawrd.com (185.158.133.1) 56(84) bytes of data.
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=1 ttl=57 time=21.1 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=2 ttl=57 time=24.3 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=3 ttl=57 time=23.0 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=4 ttl=57 time=20.4 ms
+
+--- wutsdawrd.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3022ms
+rtt min/avg/max/mdev = 20.354/22.208/24.334/1.567 ms
+23:48:43
+PING wutsdawrd.com (185.158.133.1) 56(84) bytes of data.
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=1 ttl=57 time=17.1 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=2 ttl=57 time=23.0 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=3 ttl=57 time=17.5 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=4 ttl=57 time=18.7 ms
+
+--- wutsdawrd.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3008ms
+rtt min/avg/max/mdev = 17.062/19.043/22.960/2.336 ms
+00:02:02
+PING wutsdawrd.com (185.158.133.1) 56(84) bytes of data.
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=1 ttl=57 time=20.3 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=2 ttl=57 time=20.2 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=3 ttl=57 time=19.4 ms
+64 bytes from lovable-app-cd-1-4.p.l5e.io (185.158.133.1): icmp_seq=4 ttl=57 time=21.3 ms
+
+--- wutsdawrd.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3012ms
+rtt min/avg/max/mdev = 19.377/20.301/21.347/0.701 ms
