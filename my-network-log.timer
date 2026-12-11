@@ -1,7 +1,8 @@
 [Unit]
 Description=Run the network logging service on boot
 [Timer]
-OnActiveSec=2min
+#OnActiveSec=2min
+OnCalendar=*-*-* *:0,15,30,45
 Unit=my-network-log.service
 [Install]
 WantedBy=timers.target
